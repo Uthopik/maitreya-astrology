@@ -18,3 +18,4 @@ chmod +x ./Maitreya-v8.2-x86_64.AppImage
 - **Openastro v1.2** **[Here](https://github.com/Uthopik/openastro-astrology)**
 - **Oroboros v20260924** **[Here](https://github.com/Uthopik/oroboros-astrology)**
 - **Zodiac v0.7.1** **[Here](https://github.com/Uthopik/zodiac-astrology)**
+- Numerology in **Base 9** and **Base 22** **[Here](https://github.com/Uthopik/numerology)**
